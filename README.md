@@ -9,7 +9,7 @@
 
 **An AI-powered multi-channel student support chatbot for the CloudCounselage GPI Internship Program**
 
-[🌐 Live Demo](https://cloud-counselage-production.up.railway.app/) &nbsp;·&nbsp; [✈️ Telegram Bot](https://t.me/ccgpi_bot) &nbsp;·&nbsp; [🐛 Report Bug](https://github.com/Hanshal-aether/cloud-counselage/issues)
+[🌐 Live Demo](https://cloud-counselage.onrender.com/) &nbsp;·&nbsp; [✈️ Telegram Bot](https://t.me/ccgpi_bot) &nbsp;·&nbsp; [🐛 Report Bug](https://github.com/Hanshal-aether/cloud-counselage/issues)
 
 </div>
 
